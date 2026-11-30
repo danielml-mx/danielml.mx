@@ -1,5 +1,5 @@
 ---
-date:  '2026-10-09'
+date:  '2026-11-30'
 draft: false
 title: 'Mi biblioteca personal'
 tags: ["favoritos ⭐"]    
@@ -25,7 +25,7 @@ he pirateado digitalmente. Aun así, los libros que decido adquirir físicamente
 es porque tienen un lugar especial en mi corazón, especialmente aquellos
 resaltados.
 
-**Actualmente leyendo:** Breve historia de México, José Vasconcelos
+**Actualmente leyendo:** *What's Your Dream?* --- Simon Squibb
 
 ### B --- Filosofía, psicología, religión
 
@@ -45,6 +45,7 @@ resaltados.
 - *Deja de ser tú* --- Joe Dispenza
 - *Flow: The Psychology of Optimal Experience* --- Mihaly Csikszentmihalyi
     - Un clásico y un libro muy recomendado para quienes son artistas de corazón.
+- *Getting Things Done: The Art of Stress-free Productivity* --- David Allen
 - *How to Win Friends & Influence People* --- Dale Carnegie
     - Bastante inspirador al principio, luego un poco manipulador. Los primeros
       capítulos valen la pena.
