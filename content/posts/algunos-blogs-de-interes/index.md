@@ -1,6 +1,6 @@
 ---
 title: 'Blogs de interés'
-date: '2026-11-23T08:33:10-06:00'
+date: '2026-11-30'
 tags: ["favoritos ⭐"]
               # "tecnología 💻"
               # "favoritos ⭐"
@@ -25,9 +25,11 @@ Como con las lecturas, la inclusión de una fuente aquí no necesariamente indic
     - Imágenes graciosas.
 
 - [The Rational Male by Rollo Tomassi](https://therationalmale.com/)
-    - Para los vatos. Técnicamente Rollo ahora tiene un [Substack](https://rationalmale.substack.com/), pero la calidad de sus publicaciones fue en caída libre desde que empezó a cobrar por su acceso; su mejor contenido se encuentra en su anterior sitio.
+    - Para los vatos.
+
+- [On the Rock](https://verusconditio.wordpress.com/about/)
+    - Para las damas.
 
 - [Dalrock](https://theredarchive.com/blog/Dalrock)
     - Rollo pero menos basado y más evangélico.
-
 
