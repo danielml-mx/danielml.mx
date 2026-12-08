@@ -186,4 +186,4 @@ Exec=/usr/bin/refind-install
 passwd
 ```
 
-Ahora se puede proceder a la [post-instalación](http://localhost:1313/posts/guia-de-post-instalacion-de-arch-linux/), considerando que los servicios se inicializan con el sistema de arranque OpenRC.
+Ahora se puede proceder a la [post-instalación](/posts/guia-de-post-instalacion-de-arch-linux/), considerando que los servicios se inicializan con el sistema de arranque OpenRC.
