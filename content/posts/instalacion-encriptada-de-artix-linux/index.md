@@ -99,7 +99,7 @@ Esto sólo afecta el teclado de la consola, no el de la desencriptación ni el d
 entorno gráfico.
 
 ```sh
-nvim /etc/vconsole.conf     # escribir KEYMAP=[teclado preferido] (ej. KEYMAP=la-latin1)
+nvim /etc/conf.d/keymaps     # escribir keymap=[teclado preferido] (ej. keymap=la-latin1)
 ```
 
 ### CREAR HOSTNAME
