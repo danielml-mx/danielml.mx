@@ -27,12 +27,27 @@ Esta página es material complementario de [mi video explicando la post-instalac
 ### Conectarse a internet
 
 #### Generar estanza de red
-- `wpa_passphrase "Mi Red" "m¡-c0ntr45eña"`
-- `wpa_passphrase "Mi Red" "m¡-c0ntr45eña" >> /etc/wpa-supplicant/wpa-supplicant.conf`
+```sh
+wpa_passphrase "Mi Red" "m¡-c0ntr45eña"`
+wpa_passphrase "Mi Red" "m¡-c0ntr45eña" >> /etc/wpa-supplicant/wpa-supplicant.conf
+```
 
 #### Habilitar e iniciar servicios
-- `sudo systemctl enable wpa_supplicant.service dhcpcd.service`
-- `sudo systemctl start wpa_supplicant.service dhcpcd.service`
+SystemD:
+```sh
+sudo systemctl enable wpa_supplicant.service dhcpcd.service
+sudo systemctl start wpa_supplicant.service dhcpcd.service
+```
+
+OpenRC:
+```sh
+sudo rc-update add wpa_supplicant default
+sudo rc-update add dhcpcd default
+
+sudo rc-service wpa_supplicant start
+sudo rc-service dhcpcd start
+```
+
 
 ### Instalar entorno gráfico
 
@@ -66,8 +81,27 @@ Esta página es material complementario de [mi video explicando la post-instalac
 - Editor de texto
     - neovim
 
-#### Comando corrido
-`sudo pacman -S neovim alacritty dolphin firefox man ttf-liberation noto-fonts-cjk noto-fonts-emoji pipewire pipewire-pulse wireplumber git`
+#### Comandos corridos
+
+Recomendado para principiantes:
+
+```sh
+sudo pacman -S neovim alacritty dolphin firefox man ttf-liberation \
+noto-fonts-cjk noto-fonts-emoji pipewire pipewire-pulse wireplumber git
+```
+
+Personal:
+
+```sh
+sudo pacman -S xorg xorg-xinit neovim man ttf-jetbrains-mono-nerd \
+ttf-roboto-mono-nerd ttf-liberation cantarell-fonts texlive-fontsextra \
+noto-fonts-cjk noto-fonts-emoji pipewire pipewire-pulse wireplumber git zsh \
+rsync lf fzf pass pass-otp xclip xdotool ueberzug bat librewolf xdg-utils \
+newsboat
+
+# dwm, dmenu, st y passmenu los jalo de mis repositorios
+# fonts, librewolf, lf, pass, nvim y otros los configuro con mis dotfiles
+```
 
 ### Repositorio de usuarios
 - yay
@@ -75,5 +109,12 @@ Esta página es material complementario de [mi video explicando la post-instalac
     - `makepkg -si`
 
 
+### Pacman
+Para mayor facilidad, también es buena idea [configurar `pacman`](https://www.youtube.com/watch?v=wAjimDblk_4)
 
+### Cambiar de Bash a Zsh
+```sh
+chsh -s /bin/zsh
+```
 
+Dado que `zsh` es muy básico por predeterminado, lo mejor es traer consigo un archivo de configuración anteriormente preparado.
