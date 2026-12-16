@@ -24,7 +24,7 @@ Como con las lecturas, la inclusión de una fuente aquí no necesariamente indic
 - [Stonetoss Comics](https://stonetoss.com)
     - Imágenes graciosas.
 
-- [The Rational Male by Rollo Tomassi](https://therationalmale.com/)
+- [The Rational Male by Rollo Tomassi](https://therationalmale.com/archive/)
     - Para los vatos.
 
 - [On the Rock](https://verusconditio.wordpress.com/about/)
