@@ -112,8 +112,6 @@ descargarse.
 
 Happy hacking.
 
-
-
 *Nota final: Respecto de las consideraciones morales de recibir y distribuir
 contenido sujeto a prohibiciones, si bien no profeso haber participado en
 dichos actos, opino que en la era digital, la cual se caracteriza precisamente
@@ -121,3 +119,22 @@ por un sobrealcance de los proveedores de servicios ---a tal grado de volver
 prácticamente imposible el dominio digital---, la distribución mesurada de
 dicho contenido puede considerarse una forma de resistencia civil. En otras
 palabras, si comprar no implica adueñar, distribuir no implica piratear.*
+
+### Actualización 21/12/2026
+
+Anteriormente utilizaba [Anna's Archive](https://annas-archive.pk/) para
+acceder a cualquier libro que gustara, y más que torrentear en realidad ello es
+lo que más hacía con lo que respecta la difusión... controversial... de
+contenido. Sin embargo, desafortunadamente y probablemente por la tonta
+decisión de integrar música a sus archivos, hace cinco días los administradores
+fueron bloqueados fuera de sus propios servidores. Esto representa una tremenda
+pérdida para quienes apoyamos la difusión de contenido libre.
+
+La emergente alternativa es
+[ATor](https://project-elyx.github.io/ATor/search/), donde próximamente se
+podrá buscar libros de una manera similar a como se hacía en AA. Si de pura
+casualidad resulta que tienes tiempo, ancho de banda y almacenamiento en
+exceso, te exhortaría a apoyar los esfuerzos de preservación al [*seedear* los
+torrents más necesitados](https://project-elyx.github.io/ATor/).
+
+Por ahora he regresado a utilizar [LibGen](https://libgen.li/index.php).
