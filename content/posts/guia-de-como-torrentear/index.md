@@ -135,6 +135,11 @@ La emergente alternativa es
 podrá buscar libros de una manera similar a como se hacía en AA. Si de pura
 casualidad resulta que tienes tiempo, ancho de banda y almacenamiento en
 exceso, te exhortaría a apoyar los esfuerzos de preservación al [*seedear* los
-torrents más necesitados](https://project-elyx.github.io/ATor/).
+torrents más necesitados](https://project-elyx.github.io/ATor/). Por ahora he
+regresado a utilizar [LibGen](https://libgen.li/index.php).
 
-Por ahora he regresado a utilizar [LibGen](https://libgen.li/index.php).
+Finalmente, retomando a la cuestión moral, si las [empresas pueden argumentar
+uso
+libre](https://torrentfreak.com/meta-torrented-over-81-tb-of-data-through-annas-archive-despite-few-seeders-250206/)
+al descargar este contenido ---aprovechándose de su libre disponibilidad sin siquiera
+impulsar los esfuerzos de difusión a fin de vendernos la información de vuelta---, ¿por qué nosotros no?
