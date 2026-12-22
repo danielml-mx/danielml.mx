@@ -93,18 +93,25 @@ noto-fonts-cjk noto-fonts-emoji pipewire pipewire-pulse wireplumber git
 Personal:
 
 ```sh
+sudo pacman -S neovim man ttf-jetbrains-mono-nerd ttf-roboto-mono-nerd \
+ttf-liberation cantarell-fonts texlive-fontsextra noto-fonts-cjk \
+noto-fonts-emoji pipewire pipewire-alsa pipewire-pulse pipewire-jack \
+wireplumber git zsh rsync lf fzf pass pass-otp ueberzug bat librewolf \
+xdg-utils newsboat wget hsetroot
 
-sudo pacman -S xorg xorg-xinit neovim man ttf-jetbrains-mono-nerd \
-ttf-roboto-mono-nerd ttf-liberation cantarell-fonts texlive-fontsextra \
-noto-fonts-cjk noto-fonts-emoji pipewire pipewire-alsa pipewire-pulse \
-pipewire-jack wireplumber git zsh rsync lf fzf pass pass-otp xclip xdotool \
-ueberzug bat librewolf xdg-utils newsboat
-
-# dwm, dmenu, st y passmenu los jalo de mis repositorios
+# dwm, dmenu y st los jalo de mis repositorios
 # fonts, librewolf, lf, pass, nvim y otros los configuro con mis dotfiles
 
 # este me ha ayudado a resolver problemas de audio
 sudo pacman -S sof-firmware
+
+# xorg
+sudo pacman -S xorg xorg-xinit xclip xdotool
+yay -S i3lock-color-git
+
+# wayland
+sudo pacman -S wayland wayland-protocols xorg-xwayland wlroots swaybg swaylock \
+wl-clipboard dotool
 ```
 
 ### Repositorio de usuarios
