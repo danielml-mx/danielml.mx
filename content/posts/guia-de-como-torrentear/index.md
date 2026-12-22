@@ -1,6 +1,7 @@
 ---
 title: 'Guía de cómo torrentear'
 date: '2026-12-11T09:00:42-06:00'
+lastmod: '2026-12-21'
 tags: ["tecnología 💻"]
               # "tecnología 💻"
               # "favoritos ⭐"
