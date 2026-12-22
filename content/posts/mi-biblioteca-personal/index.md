@@ -22,7 +22,7 @@ Congress](https://www.loc.gov/catdir/cpso/lcco/). Dicho esto, no porque los
 tenga significa que los haya leído, y no porque un libro no aparezca aquí
 significa que no lo haya leído, pues francamente la mayoría de los libros los
 he pirateado digitalmente. Aun así, los libros que decido adquirir físicamente
-es porque tienen un lugar especial en mi corazón, especialmente aquellos
+es porque los considero especialmente relevantes, particularmente aquellos
 resaltados.
 
 **Actualmente leyendo:** *What's Your Dream?* --- Simon Squibb
@@ -88,12 +88,12 @@ resaltados.
 
 ### P --- Lenguaje y literatura
 - ***1984* --- George Orwell**
-    - Hasta la fecha la mejor novela que 
 - *El alquimista* --- Paulo Coelho
 - *El lobo estepario* --- Herman Hesse
 - *Fahrenheit 451* --- Ray Bradbury
 - ***Inferno* --- Dante Alighieri (traducción de John Ciardi)**
-- *Los hermanos Karamazov* --- Fyodor Mikhaylovich Dostoyevskiy
+- *Los hermanos Karamazov* --- Fiódor Dostoyevski
+    - Al principio pensé que estaba sobrevalorado, pero mientras más tiempo pasa mejor aprecio su profundidad.
 - ***Purgatorio* --- Dante Alighieri (traducción de John Ciardi)**
     - La joya de la corona es el *Paradiso* por ser el más hermoso, el más popular es el *Inferno* por ser el más turbio, pero en lo personal mi favorito es el *Purgatorio* por lidiar con la vida penitente terrenal.
 - ***Paradiso* --- Dante Alighieri (traducción de John Ciardi)**
@@ -104,6 +104,7 @@ resaltados.
 - *Antifragile: Things That Gain From Disorder* --- Nassim Nicholas Taleb
     - ¡Soy antifrágil!
 - *Steve Jobs* --- Karen Blumenthal
+    - Excelente artista; ingeniero, no tanto...
 - *The Black Swan: The Impact of the Highly Improbable* --- Nassim Nicholas Taleb
 
 ### R --- Medicina

@@ -1,12 +1,10 @@
-+++
-date = '2024-12-06T17:23:24-06:00'
-draft = false
-title = 'Sobre mí'
-
-toc = false
-readingTime = false
-
-+++
+---
+date: '2024-12-06T17:23:24-06:00'
+draft: false
+title: 'Sobre mí'
+toc: false
+readingTime: false
+---
 
 <div style="text-align: center">
   <img src="screenshot-032225-010141.png" style="width:70%; height:auto;">
@@ -14,15 +12,10 @@ readingTime = false
 
 ### ¿Quién soy?
 
-Soy Daniel Muñoz Lozano, tengo 23 años y soy muy devoto a mi
-fe católica. Me interesa la filosofía, la espistemología y el
-desarrollo de software.
-
-
-<!--
-### Mis intereses
-Catolicismo, software libre, filosofía, epistemología
--->
+Soy Daniel Muñoz Lozano, tengo 24 años y soy muy devoto a mi fe católica. Entre
+mis intereses se encuentran la filosofía, la epistemología, la psicología, el
+derecho, la economía y el desarrollo de software. Puedes darle un vistazo a
+[mi biblioteca](/posts/mi-biblioteca-personal/) para conocer más al respecto.
 
 ### Mis obras favoritas
 - **Divina Commedia** - Dante Alighieri
@@ -30,7 +23,6 @@ Catolicismo, software libre, filosofía, epistemología
 - **1984** - George Orwell
 - **Skin in the Game: Hidden Asymmetries in Daily Life** - Nassim Nicholas Taleb
 - **Manhood in the Making: Cultural Concepts of Masculinity** - David D. Gilmore
-- **Boys Adrift: The Five Factors Driving the Growing Epidemic of Unmotivated Boys and Underachieving Young Men** - Leonard Sax
 
 ### Atribuciones, créditos y redistribución
 Este sitio fue creado con [Hugo](https://gohugo.io) y el
@@ -52,4 +44,3 @@ licencia de código buena).
 - Número: [``+52 81 8687 3759``](tel:528186873759) 
 -->
 
-***
