@@ -6,7 +6,7 @@ artículos de opinión sobre temáticas que me interesan. La mayoría de lo que
 hago y leo es bastante diferente de lo que sugiere el discurso moderno (es
 original, si me atrevo a decirlo), entonces algo aprenderás visitando por aquí.
 
-# Stack
+## Stack
 El sitio web funciona con [Hugo](https://gohugo.io), el cual me permite
 mantenerlo sumamente ligero y fácil de manejar al sólo tener que editar
 archivos Markdown para publicar contenido.
@@ -23,7 +23,7 @@ Para el *theme* del sitio utilizo el tema
 [Stack](https://github.com/CaiJimmy/hugo-theme-stack) de
 [Jimmy](https://jimmycai.com) con varias ediciones personales.
 
-# Redistribución
+## Redistribución
 Todo el contenido de este sitio está protegido bajo la licencia CC BY-NC-ND
 4.0, lo cual a grandes rasgos significa que se puede redistribuir siempre y
 cuando se proporcione crédito al autor, no se modifique lo dicho y se
@@ -31,7 +31,7 @@ redistribuya sin fines comerciales. Por otro lado, el código de este sitio web
 se puede redistribuir bajo los términos de la GPLv3 (la única licencia de
 código buena).
 
-# Nota sobre la política de IA
+## Nota sobre la política de IA
 Soy muy insistente sobre la autenticidad en la web, y si de por sí ya se estaba
 saturando de contenido mediocre gracias a la monetización y la SEO, la
 inteligencia artificial sólo ha llegado para empeorar las cosas. Es por ello
