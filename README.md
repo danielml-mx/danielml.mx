@@ -6,6 +6,8 @@ artículos de opinión sobre temáticas que me interesan. La mayoría de lo que
 hago y leo es bastante diferente de lo que sugiere el discurso moderno (es
 original, si me atrevo a decirlo), entonces algo aprenderás visitando por aquí.
 
+<img width="3246" height="1696" alt="Screenshot 2026-12-22 at 02-25-34 Daniel Muñoz Lozano" src="https://github.com/user-attachments/assets/b09f7de8-582e-428a-a5c2-cefe6da2750a" />
+
 ## Stack
 El sitio web funciona con [Hugo](https://gohugo.io), el cual me permite
 mantenerlo sumamente ligero y fácil de manejar al sólo tener que editar
