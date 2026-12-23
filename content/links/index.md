@@ -3,6 +3,7 @@ date = ''
 draft = false
 title = 'Ligas'
 readingTime = false
+comments = false
 
 [[links]]
 title = "RSS"
