@@ -69,6 +69,14 @@ enabled = true
 [imageProcessing.thumbnail]
 enabled = true
 
+[cookies]
+enabled      = false
+showSettings = false
+
+[cookies.categories]
+analytics  = false
+functional = true
+
 ## Comments
 [comments]
 enabled = true
