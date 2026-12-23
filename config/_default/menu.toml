@@ -7,6 +7,7 @@ weight = 1
 
 [main.params]
 icon = "home"
+newtab = false
 
 [[main]]
 name = "Sobre mí"
@@ -17,23 +18,17 @@ identifier = "about"
 [main.params]
 icon = "about"
 
-#[[main]]
-#name = "Buscar"
-#url = "/search"
-#identifier = "search"
-#weight = 3
-
-#[main.params]
-#icon = "search"
-
 [[main]]
+identifier = "archives"
 name = "Publicaciones"
 url = "/archives"
+slug = "archives"
+layout = "archives"
 weight = 4
-identifier = "archives"
 
 [main.params]
 icon = "archives"
+
 
 [[main]]
 name = "Favoritos"
@@ -90,6 +85,7 @@ weight = 1
 
 [social.params]
 icon = "brand-youtube"
+newtab = true
 
 [[social]]
 identifier = "github"
@@ -99,6 +95,7 @@ weight = 2
 
 [social.params]
 icon = "brand-github"
+newtab = true
 
 #[[social]]
 #identifier = "leetcode"
@@ -117,4 +114,5 @@ weight = 3
 
 [social.params]
 icon = "brand-mastodon"
+newtab = true
 

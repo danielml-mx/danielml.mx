@@ -3,86 +3,70 @@ mainSections = ["posts"]
 
 # Output page's full content in RSS.
 rssFullContent = true
-favicon = "/favicon.ico"
+
+favicon        = "/favicon.ico"
+
+# Accepted values: "default", "lastmod"
+# default = see https://gohugo.io/quick-reference/glossary/#default-sort-order
+# lastmod = sort by last modified date, in descending order
+SortBy              = "lastmod"
 
 [footer]
+#since      = 2020
 customText = ""
 
 [dateFormat]
-published = "Jan 02, 2006"
+published   = "Jan 02, 2006"
 lastUpdated = "Jan 02, 2006"
 
 [sidebar]
-emoji = ""
-#subtitle = "Católico ferviente, promotor de la libertad y el más grande amante en todo Monterrey. Bienvenido a mi blog."
+emoji    = ""
 subtitle = "Bienvenido a mi blog."
-
-[sidebar.avatar]
-enabled = true
-local = true
-src = "img/avatar.png"
+avatar   = "img/avatar.png"
 
 [article]
 headingAnchor = true
-math = false
-readingTime = true
+math          = false
+readingTime   = true
 
 [article.license]
 enabled = false
 default = "CC BY-NC-ND 4.0"
 
-## Widgets
-[[widgets.homepage]]
-type = "search"
-
-[[widgets.homepage]]
-type = "archives"
-
-[widgets.homepage.params]
-limit = 5
-
-#[[widgets.homepage]]
-#type = "categories"
-#
-#[widgets.homepage.params]
-#limit = 10
-
-[[widgets.homepage]]
-type = "tag-cloud"
-
-[widgets.homepage.params]
-limit = 10
-
-[[widgets.page]]
-type = "toc"
-
-[[widgets.page]]
-type = "search"
-
-[[widgets.page]]
-type = "archives"
-
-[[widgets.page]]
-type = "tag-cloud"
+[widgets]
+    homepage = [
+        { type = "search" },
+        { type = "archives", params = { limit = 5 } },
+        #{ type = "categories", params = { limit = 10 } },
+        { type = "tag-cloud", params = { limit = 10 } },
+    ]
+    page = [
+        { type = "toc" },
+        { type = "search" },
+        { type = "archives", params = { limit = 5 } },
+        #{ type = "categories", params = { limit = 10 } },
+        { type = "tag-cloud", params = { limit = 10 } },
+    ]
 
 [opengraph.twitter]
 site = ""
 card = "summary_large_image"
 
-[defaultImage.opengraph]
-enabled = false
-local = false
-src = ""
-
 [colorScheme]
-toggle = false
+toggle  = false
 default = "dark"
 
-# optimize images
-[imageProcessing.cover]
-enabled = true
+#[imageProcessing]
+#autoOrient = false
+
+#[imageProcessing.external]
+#timeout = "5s"
 
 [imageProcessing.content]
+enabled = true
+#widths  = [800, 1600, 2400]
+
+[imageProcessing.thumbnail]
 enabled = true
 
 ## Comments
@@ -97,65 +81,5 @@ apiKey = ""
 admin = ""
 adminLabel = ""
 
-[comments.utterances]
-repo = ""
-issueTerm = "pathname"
-label = ""
-
-[comments.remark42]
-host = ""
-site = ""
-locale = ""
-
-[comments.vssue]
-platform = ""
-owner = ""
-repo = ""
-clientId = ""
-clientSecret = ""
-autoCreateIssue = false
-
-[comments.waline]
-serverURL = ""
-lang = ""
-visitor = ""
-avatar = ""
-emoji = ["https://cdn.jsdelivr.net/gh/walinejs/emojis/weibo"]
-requiredMeta = ["name", "email", "url"]
-placeholder = ""
-
-[comments.waline.locale]
-admin = "Admin"
-
-[comments.twikoo]
-envId = ""
-region = ""
-path = ""
-lang = ""
-
-[comments.cactus]
-defaultHomeserverUrl = "https://matrix.cactus.chat:8448"
-serverName = "cactus.chat"
-siteName = ""
-
-[comments.giscus]
-repo = ""
-repoID = ""
-category = ""
-categoryID = ""
-mapping = ""
-lightTheme = ""
-darkTheme = ""
-reactionsEnabled = 1
-emitMetadata = 0
-
-[comments.gitalk]
-owner = ""
-admin = ""
-repo = ""
-clientID = ""
-clientSecret = ""
-
-[comments.cusdis]
-host = ""
-id = ""
+    # See all the available configurations at https://github.com/CaiJimmy/hugo-theme-stack/blob/master/config/_default/params.toml
+    # Copy the configurations you need from there and paste it here.
