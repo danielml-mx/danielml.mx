@@ -1,6 +1,7 @@
 ---
 title: '{{ replace .File.ContentBaseName "-" " " | title }}'
 date: '{{ .Date }}'
+lastmod: '{{ .Date }}'
 tags: []
               # "tecnología 💻"
               # "favoritos ⭐"
@@ -10,5 +11,5 @@ readingTime: true
 comments: true
 toc: false
 draft: true
-image: '/{{ .Section }}/{{ .Name }}/cover.jpg'
+image: '/{{ .Section }}/{{ .Name }}/cover.png'
 ---
