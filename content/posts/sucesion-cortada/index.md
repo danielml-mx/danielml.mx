@@ -1,7 +1,7 @@
 ---
 title: 'Sucesión cortada'
-date: '2026-12-25'
-lastmod: '2026-12-25'
+date: '2026-12-25T18:41:03-06:00'
+lastmod: '2026-12-25T18:41:03-06:00'
 tags: ["opinión 🤔"]
               # "tecnología 💻"
               # "favoritos ⭐"

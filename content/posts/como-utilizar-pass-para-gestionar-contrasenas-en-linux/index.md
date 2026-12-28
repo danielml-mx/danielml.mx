@@ -1,6 +1,6 @@
 ---
 title: 'Cómo utilizar pass para gestionar contraseñas en Linux'
-date: '2026-12-25'
+date: '2026-12-24T18:41:03-06:00'
 tags: [ "tecnología 💻"]
               # "tecnología 💻"
               # "favoritos ⭐"
