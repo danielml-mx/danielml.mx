@@ -1,5 +1,6 @@
 ---
 date: '2024-12-06T17:23:24-06:00'
+lastmod: '2026-12-22T17:23:24-06:00'
 draft: false
 title: 'Sobre mí'
 toc: false

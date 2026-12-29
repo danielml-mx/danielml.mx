@@ -1,7 +1,6 @@
 ---
 title: 'Guía de post-instalación de Arch Linux'
 date: '2025-02-12T23:35:49-06:00'
-lastmod: '2026-12-24'
 tags: ["tecnología 💻"]     
               # "linux 🐧"
               # "tecnología 💻"
@@ -97,14 +96,18 @@ Personal:
 sudo pacman -S neovim man ttf-jetbrains-mono-nerd ttf-roboto-mono-nerd \
 ttf-liberation cantarell-fonts texlive-fontsextra noto-fonts-cjk \
 noto-fonts-emoji pipewire pipewire-alsa pipewire-pulse pipewire-jack \
-wireplumber git zsh rsync lf fzf pass pass-otp ueberzug bat librewolf \
-xdg-utils newsboat wget hsetroot dunst
+wireplumber git zsh rsync lf fzf pass pass-otp ueberzugpp bat librewolf \
+xdg-utils newsboat wget hsetroot dunst imagemagick ffmpegthumbnailer \
+unrar-free unzip libreoffice
 
 # dwm, dmenu y st los jalo de mis repositorios
 # fonts, librewolf, lf, pass, nvim y otros los configuro con mis dotfiles
 
 # este me ha ayudado a resolver problemas de audio
 sudo pacman -S sof-firmware
+
+# (algunos) paquetes de AUR que utilizo
+yay -S epub-thumbnailer-git
 
 # xorg
 sudo pacman -S xorg xorg-xinit xclip xdotool

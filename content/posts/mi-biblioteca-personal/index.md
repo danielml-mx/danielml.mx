@@ -93,7 +93,7 @@ resaltados.
 - *Fahrenheit 451* --- Ray Bradbury
 - ***Inferno* --- Dante Alighieri (traducción de John Ciardi)**
 - *Los hermanos Karamazov* --- Fiódor Dostoyevski
-    - Al principio pensé que estaba sobrevalorado, pero mientras más tiempo pasa mejor aprecio su profundidad.
+    - Al principio pensé que estaba sobrevalorado, pero mientras más tiempo pasa mejor aprecio su profundidad. Quién sabe qué habría sido de la secuela...
 - ***Purgatorio* --- Dante Alighieri (traducción de John Ciardi)**
     - La joya de la corona es el *Paradiso* por ser el más hermoso, el más popular es el *Inferno* por ser el más turbio, pero en lo personal mi favorito es el *Purgatorio* por lidiar con la vida penitente terrenal.
 - ***Paradiso* --- Dante Alighieri (traducción de John Ciardi)**
