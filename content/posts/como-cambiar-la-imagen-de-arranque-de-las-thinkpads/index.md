@@ -9,7 +9,7 @@ tags: ["tecnología 💻"]
 readingTime: true
 comments: true
 toc: true
-draft: true
+draft: false
 #image: '/posts/como-cambiar-la-imagen-de-arranque-de-las-thinkpads/cover.png'
 ---
 
