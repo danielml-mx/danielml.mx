@@ -12,9 +12,9 @@
         inline = [['\(', '\)']]
 
 [tableOfContents]
-    endLevel   = 4
+    endLevel   = 10
     ordered    = false
-    startLevel = 3
+    startLevel = 0
 
 [highlight]
     noClasses          = false
