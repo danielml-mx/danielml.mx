@@ -98,7 +98,7 @@ ttf-liberation cantarell-fonts texlive-fontsextra noto-fonts-cjk \
 noto-fonts-emoji pipewire pipewire-alsa pipewire-pulse pipewire-jack \
 wireplumber git zsh rsync lf fzf pass pass-otp ueberzugpp bat librewolf \
 xdg-utils newsboat wget hsetroot dunst imagemagick ffmpegthumbnailer \
-unrar-free unzip libreoffice
+unrar-free unzip libreoffice linux-headers
 
 # dwm, dmenu y st los jalo de mis repositorios
 # fonts, librewolf, lf, pass, nvim y otros los configuro con mis dotfiles
