@@ -10,7 +10,7 @@ readingTime: true
 comments: true
 toc: true
 draft: false
-#image: '/posts/como-cambiar-la-imagen-de-arranque-de-las-thinkpads/cover.png'
+image: '/posts/como-cambiar-la-imagen-de-arranque-de-las-thinkpads/cover2.jpg'
 ---
 
 ## Introducción
@@ -40,7 +40,7 @@ En la barra de texto podrás buscar el modelo de tu laptop. Para garantizar comp
 
 <figure class="centerimg">
 <img class="img" width="90%" height="auto" src="x1y5.png" alt="x1y5.png" >
-<figcaption><i>Mi laptop identificada.</i></figcaption>
+<figcaption><i>Mi laptop identificada</i></figcaption>
 </figure>
 
 Una vez haya sido identificado tu dispositivo, daremos click en la primera opción **Drivers & Software**. Se abrirá un diálogo adicional, en el cuál deberemos seleccionar, debajo de **Manual Update**, **Select Drivers**.
@@ -169,7 +169,7 @@ Tu USB debería verse algo así:
 
 <figure class="centerimg">
 <img class="img" width="90%" height="auto" src="usb.png" alt="usb.png" >
-<figcaption><i>Los directorios del USB, los archivos dentro de Flash/ y el logo con el nombre correcto.</i></figcaption>
+<figcaption><i>Los directorios del USB, los archivos dentro de Flash/ y el logo con el nombre correcto</i></figcaption>
 </figure>
 
 Ahora podemos proceder al arranque desde el USB.
@@ -183,18 +183,39 @@ después de reiniciar, cuando aparece precisamente la imagen de arranque, o bien
 presionando <kbd>Enter</kbd> y presionando la tecla indicada para ir para al
 menú de selección de medio de arranque.
 
+<figure class="centerimg">
+<img class="img" width="80%" height="auto" src="startup-interrupt-menu.jpg" alt="startup-interrupt-menu.jpg" >
+<figcaption><i>Menú de interrupción de arranque</i></figcaption>
+</figure>
+
+<figure class="centerimg">
+<img class="img" width="70%" height="auto" src="boot-menu.jpg" alt="boot-menu.jpg" >
+<figcaption><i>Menú de selección de dispositivo de arranque</i></figcaption>
+</figure>
+
 Si te enfrentas problemas al iniciar la herramienta o no aparece tu USB como
 medio de arranque, puede que tengas que ir a la configuración de BIOS de tu
 máquina primero para cambiar algunas opciones de configuración. En particular
-querrás desactivar *Secure RollBack Prevention* ya que, si de casualidad
+querrás desactivar **Secure RollBack Prevention** ya que, si de casualidad
 resulta que ya tienes la versión de BIOS más reciente, la herramienta no
-ejecutará. Adicionalmente puede que tengas que deshabilitar *Secure Boot* y
+ejecutará. Adicionalmente puede que tengas que deshabilitar **Secure Boot** y
 permitir el arranque desde dispositivos USB.
+
+<figure class="centerimg">
+<img class="img" width="70%" height="auto" src="secure-rollback-prevention.jpg" alt="secure-rollback-prevention.jpg" >
+<figcaption><i>Opción "Secure RollBack Prevention" deshabilitada</i></figcaption>
+</figure>
 
 Una vez que arranques exitosamente a la herramienta, sólo sigue las
 instrucciones y asegúrate de seleccionar sí (Y) cuando se te pregunte que si
 quieres utilizar la imagen de arranque personalizada detectada (si no sigue las
 especificaciones, es aquí donde te notificará y la herramienta no ejecutará).
+
+<figure class="centerimg">
+<img class="img" width="70%" height="auto" src="bios-update-utility.jpg" alt="bios-update-utility.jpg" >
+<figcaption><i>Herramienta de actualización de BIOS</i></figcaption>
+</figure>
+
 Cuando termine de ejecutar y el BIOS haya sido actualizado exitosamente,
 verás tu nueva imagen al reiniciar.
 
